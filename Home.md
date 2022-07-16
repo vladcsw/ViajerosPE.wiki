@@ -1,0 +1,3 @@
+# Welcome to the Viajeros PE wiki!
+## Plugin Lombok 🌶️
+> El plugin lombok es una librería que permite agregar anotaciones, aligerando de esta manera la escritura de código. Sin embargo, la integración de esta librería con versiones actuales del IDE Android Studio de Jetbrains, cuenta con algunos problemas, por lo cual se siguió el siguiente tutorial para solucionar dicho problema de compatibilidad _**(https://youtu.be/A14hrtUeNWU)**_ y la versión de la siguiente librería para integración [lombok-plugin-0.34.1-2019.1.zip](https://github.com/vladcsw/ViajerosPE/files/9126572/lombok-plugin-0.34.1-2019.1.zip).
